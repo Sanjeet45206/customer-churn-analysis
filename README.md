@@ -27,7 +27,9 @@ Around 1 in 4 customers of this telecom company cancel their service. Acquiring 
 
 With balanced class weights, the models catch **72–78% of actual churners** (recall) at ROC-AUC ≈ 0.84. In churn prediction, recall matters more than raw accuracy — a missed churner is a lost customer, while a false alarm only costs a retention offer.
 
-![Feature importance](images/feature_importance.png)
+![Feature importance]
+<img width="697" height="484" alt="feature_importance" src="https://github.com/user-attachments/assets/9dba70a3-7d07-4632-b1c3-0bcbc375563f" />
+
 
 ## Key Insights
 
